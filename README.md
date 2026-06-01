@@ -6,7 +6,7 @@ Cây thư mục của bài 1 và bài 2
 <img width="1275" height="69" alt="image" src="https://github.com/user-attachments/assets/d91cbe12-d192-4b99-bdf8-ec064236f6a0" />
 nội dung và kết quả bài 1
 
-<img width="1275" height="69" alt="image" src="https://github.com/user-attachments/assets/486de67c-d1ed-4372-98ef-dd2408ccd6aa" />
+<img width="1183" height="921" alt="image" src="https://github.com/user-attachments/assets/38998db6-0b04-4eb1-93f5-bf02b0187fe1" />
 <img width="1129" height="161" alt="image" src="https://github.com/user-attachments/assets/665f929a-bc22-44d7-9378-9986aa355724" />
 nội dung và kết quả bài 2
 
